@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheu Hisa Tijani | Academic Profile</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  color: #263238;
+  background: #f5f7fa;
+}
+
+header {
+  background: #073b35;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+nav {
+  background: #052c28;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #f4c542;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  padding: 28px;
+  margin: 22px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+h2 {
+  color: #087567;
+  border-bottom: 2px solid #e6bd45;
+  padding-bottom: 8px;
+}
+
+footer {
+  background: #073b35;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+li {
+  margin-bottom: 9px;
+}
+
+a {
+  color: #087567;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SHEU HISA TIJANI</h1>
+<p>Educator | Arabic and Islamic Studies Scholar | Researcher | Author</p>
+<p>Academic and Professional Portfolio</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#career">Career</a>
+<a href="#research">Research</a>
+<a href="#publications">Publications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+Sheu Hisa Tijani is a Nigerian educator, researcher, author and
+scholar of Arabic and Islamic Studies. He has professional experience
+in teaching, academic administration, research and literary
+contributions.
+</p>
+
+<p>
+He holds a Bachelor of Arts in Islamic Studies and a Nigeria
+Certificate in Education (NCE). He is registered with the Teachers
+Registration Council of Nigeria (TRCN) and is currently pursuing
+a Master's degree.
+</p>
+
+<p>
+He currently serves as Vice Principal (Academics) at Government
+Secondary School ADS Akeetan, Oyo State, Nigeria.
+</p>
+</section>
+
+<section id="education">
+<h2>Educational Qualifications</h2>
+<ul>
+<li>B.A. Islamic Studies, Kogi State University, Anyigba.</li>
+<li>Diploma in Arabic and Islamic Studies.</li>
+<li>Nigeria Certificate in Education (NCE).</li>
+<li>Teachers Registration Council of Nigeria (TRCN), 2020.</li>
+<li>Currently pursuing a Master's degree.</li>
+</ul>
+</section>
+
+<section id="career">
+<h2>Professional Experience</h2>
+<ul>
+<li><b>2025–Present:</b> Vice Principal (Academics), Government Secondary School ADS Akeetan, Oyo State.</li>
+<li><b>2021–2025:</b> Class Teacher, Government Secondary School, Orita Aperin, Ibadan.</li>
+<li><b>2017:</b> Class Teacher, Army Day Secondary School, Agenebode, Edo State.</li>
+<li><b>2017:</b> Class Teacher, Maasha Allah Comprehensive College, Oyo.</li>
+<li><b>2015–2016:</b> Class Teacher, Bāri College of Arabic and Islamic Studies, Ibadan.</li>
+</ul>
+</section>
+
+<section id="research">
+<h2>Research Interests</h2>
+<ul>
+<li>Arabic Language and Literature.</li>
+<li>Islamic Studies.</li>
+<li>Islamic Sufism and Intellectual History.</li>
+<li>Arabic Language Teaching and Learning.</li>
+<li>Islamic Leadership and Contemporary Religious Studies.</li>
+</ul>
+</section>
+
+<section id="publications">
+<h2>Books and Publications</h2>
+<ul>
+<li><b>Durar-ul-Hikam (Pearls of Maxims)</b>, 2011.</li>
+<li><b>Sheikh Isa Abdul-Salam's Contributions to Islamic Sufism and Formation of FASHTMON in Nigeria</b>, 2014.</li>
+<li><b>The Dynamics of the Leadership Crises in Jacfariyya Jama'at</b>, 2015.</li>
+<li><b>Durar-ul-Hikam: Arabic Textbook for Basic Classes in Nigeria</b>, Second Edition, 2026.</li>
+</ul>
+
+<h3>Published Journal Articles</h3>
+<ul>
+<li>A Study of the Activities of Fashtmon Jacfariyya and Their Impacts in Contemporary Nigerian Sufism (2017).</li>
+<li>Contributions of Sheikh Isa Abdul Salam (R.T.A) to Islamic Sufism in Nigeria (1940–1983) (2018).</li>
+</ul>
+
+<h3>Book Chapters</h3>
+<ul>
+<li>Dynamics of Leadership Crises in Jacfariyya (2018).</li>
+<li>Difficulties in the Teaching of Arabic Language to Non-Native Speakers: Problems and Prospects (2021).</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact Information</h2>
+<p><b>Email:</b>
+<a href="mailto:sheuhisa@gmail.com">sheuhisa@gmail.com</a></p>
+
+<p><b>Telephone:</b> 08036847523</p>
+
+<p><b>Location:</b> Oyo State, Nigeria.</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Sheu Hisa Tijani. All Rights Reserved.</p>
+<p>Academic and Professional Portfolio</p>
+</footer>
+
+</body>
+</html>
